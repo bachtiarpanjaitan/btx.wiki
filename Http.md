@@ -3,7 +3,7 @@ StaticResponse.php use for generalization response code, actually extend functio
 
 > Available methods
 - _fakeResponse(status = 200, message, data)_
-    - To make fake response for testing
+    - To make response 200 (OK)
     - **@param** *status* code
     - **@param** *message* message response
     - **@param** *data* data response
