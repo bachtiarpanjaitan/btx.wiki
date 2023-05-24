@@ -1,5 +1,5 @@
 ### StaticResponse
-StaticResponse.php use for generalization response code, actually extend function from [App\Libraries\ApiResponse](https://github.com/bachtiarpanjaitan/btx/blob/main/btx/http/src/Libraries/ApiResponse.php)
+StaticResponse.php use for generalization response code, actually extend function from [Http\Libraries\ApiResponse](https://github.com/bachtiarpanjaitan/btx/blob/main/btx/http/src/Libraries/ApiResponse.php)
 
 > Available methods
 - _fakeResponse(status = 200, message, data)_
