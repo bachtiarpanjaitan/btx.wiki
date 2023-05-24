@@ -61,7 +61,7 @@ so, to filter data using department name or division name from user list you can
 |department__division__name_is| filter user using division name where division name is [value] | department__division__name_is: it |
 
 #### Using Trait
-- Import Trait From Btx Package in your controller with `use Btx\QueryFilter\Traits\QueryFilter;`
+- Import Trait From Btx Package in your controller with `use Btx\Query\Traits\QueryFilter;`
 - Implement the trait `use QueryFilter`
 - Before query executing use function on trait `$this->filter(Model)`
 
