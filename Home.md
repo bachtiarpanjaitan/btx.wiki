@@ -53,4 +53,5 @@ _laravel_ config/app.php
 then, dump autoload using command <code>composer dump-autoload</code>
 
 **Using Composer**
+
 Not currently available
