@@ -91,19 +91,19 @@ Example:
 ```
 namespace App\Models;
 use Btx\Query\Model;
-class Product extends Model
+class User extends Model
 {
-  public function unit(){
-    return $this->hasOne(ProductUnit::class,'id','unit_id');
+  public function department(){
+    return $this->hasOne(Department::class,'id','department_id');
   }
   ...
 }
 
-class ProductController extends Controller(){
+class UserController extends Controller(){
 
-   public function getProducts(Request $request){
+   public function getUsers(Request $request){
         //implement filter function
-        $users = Product::with('unit')->filter()->get();
+        $users = User::with('department')->filter()->get();
         return response()->json(['data' => $users]);
    }
    
