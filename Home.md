@@ -1,7 +1,8 @@
 #### A Common Fiture Package for Laravel Framework
 
-#### Instalation
+### Instalation
 **Manual Instalation**
+
 Download repo and extract into your {root project}/packages folder.
 ```
 ├── app
@@ -51,3 +52,4 @@ _laravel_ config/app.php
 ```
 then, dump autoload using command <code>composer dump-autoload</code>
 
+**Using Composer**
