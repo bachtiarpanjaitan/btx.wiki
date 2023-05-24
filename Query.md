@@ -89,7 +89,7 @@ class UserController extends Controller(){
 
 Example:
 ```
-namespace App\Models;
+//Model
 use Btx\Query\Model;
 class User extends Model
 {
@@ -99,6 +99,7 @@ class User extends Model
   ...
 }
 
+//Controller
 class UserController extends Controller(){
 
    public function getUsers(Request $request){
