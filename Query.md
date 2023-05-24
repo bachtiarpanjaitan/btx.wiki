@@ -3,7 +3,7 @@ Now API parameters can be used with the REST API to filter, sort and paginate re
 
 > NOTE: Only work with SQL database like MySQL, SQLServer, PostgreSQL, SQLite, MariaDB
 
-see [Source Code](https://github.com/Bataxdev/lumen-base-app/tree/main/packages/btx/query/src/Traits)
+see [Source Code](https://github.com/bachtiarpanjaitan/btx/blob/main/btx/query/src/Traits/QueryFilter.php)
 
 #### Support Query Filter
 | Query | Required | Description | Example|
