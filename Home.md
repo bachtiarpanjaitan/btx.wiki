@@ -8,7 +8,15 @@
 * Laravel
 * Lumen
 #### Instalation
-**Manual Instalation**
+
+**Install using Composer**
+
+Run command <code>composer require btx/btx</code>, then <code>composer dump-autoload</code>
+
+
+
+**Install Manual**
+
 Download repo and extract into your {root project}/packages folder.
 ```
 ├── app
@@ -25,10 +33,10 @@ Add this line autoload.psr-4 in your composer.json (You can choose one or all of
 "autoload": {
     "psr-4": {
         ...
-        "Btx\\Query\\":"packages/btx/btx/query/src/",
-        "Btx\\Common\\":"packages/btx/btx/common/src/",
-        "Btx\\Http\\":"packages/btx/btx/http/src/",
-        "Btx\\File\\":"packages/btx/btx/file/src/"
+        "Btx\\Query\\":"packages/btx/query/src/",
+        "Btx\\Common\\":"packages/btx/common/src/",
+        "Btx\\Http\\":"packages/btx/http/src/",
+        "Btx\\File\\":"packages/btx/file/src/"
     },
     "files": [
         ...
@@ -57,4 +65,6 @@ _laravel_ config/app.php
 ],
 ```
 then, dump autoload using command <code>composer dump-autoload</code>.
+
+See detail documentations on [Wiki](https://github.com/bachtiarpanjaitan/btx/wiki)
 
