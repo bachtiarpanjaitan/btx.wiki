@@ -60,8 +60,8 @@ _laravel_ config/app.php
  
     Btx\Query\BtxQueryFilterServiceProvider::class,
     Btx\Common\BtxCommonServiceProvider::class,
-    Btx\File\BtxCommonServiceProvider::class,
-    Btx\File\BtxHttpServiceProvider::class
+    Btx\File\BtxFileServiceProvider::class,
+    Btx\Http\BtxHttpServiceProvider::class
 ],
 ```
 then, dump autoload using command <code>composer dump-autoload</code>.
