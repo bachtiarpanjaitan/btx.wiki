@@ -25,7 +25,7 @@ see [Source Code](https://github.com/bachtiarpanjaitan/btx/blob/main/btx/query/s
 | [column]_notin | optional | get data where column value not in [values] | age_notin: 10,25,30|
 
 #### Query Filter in Relationship Database
-Even query can filter data in relationship table up to 3 deep table relationship. Example relationship data
+Even query can filter data in relationship table up to 3 deep table relationship. Example 2 deep relationship data
 ```mermaid
 graph LR
 A[User] -- user has one department --> B[Department]
