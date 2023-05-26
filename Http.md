@@ -1,4 +1,4 @@
-### Btx\Http
+### Using Trait
 #### StaticResponse
 StaticResponse.php use for generalization response code, actually extend function from [Http\Libraries\ApiResponse](https://github.com/bachtiarpanjaitan/btx/blob/main/btx/http/src/Libraries/ApiResponse.php)
 
