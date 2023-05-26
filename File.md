@@ -1,7 +1,7 @@
 ### Using Class Upload
 Save image or file from Request parameter
 #### Available Options Image Upload
-| option | Description | default | required |
+| Option | Description | Default | Required |
 |--|--|--|--|
 | file | Attribute image request | image | y |
 | size | final size [width,height] | [300,300] | y |
@@ -10,7 +10,7 @@ Save image or file from Request parameter
 | rules | Laravel validation format | - | n |
 
 #### Available Options File Upload
-| option | Description | default | required |
+| Option | Description | Default | Required |
 |--|--|--|--|
 | file | Attribute image request | file | y |
 | path | Destination path | - | y |
