@@ -64,3 +64,19 @@ class BlogService {
 | unauthorized() | status code 401 |
 | notFound(text,direction) | status code 404 |
 | internalServerError(text,data) | status code 500 |
+
+#### Example
+
+```
+use Btx\Http\Response;
+
+class BlogService {
+
+    /** function to get blogs */
+    ...
+        $results = Blog::all();
+        if(!empty($result) Response::ok('Loaded',$results)
+    ...
+}
+
+```
