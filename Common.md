@@ -1,4 +1,5 @@
-#### Available Methods
+### Using Class Upload
+#### Available Options Image Upload
 | Methods | Class | Description |
 |--|--|--|
 | generate(number, language) | SpellNumber | Spelling number into another language. Available language: id (default)|
@@ -17,9 +18,9 @@ class UserController {
     ...
         $number = 225000;
         $spell = SpellNumber::generate($number);
+        //$spell must be : "Dua Ratus Dua Puluh Lima Ribu"
         Response::ok('Uploaded',$spell)
     ...
 }
-
 
 ```
