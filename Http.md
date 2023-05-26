@@ -54,5 +54,5 @@ class BlogService {
 
 ```
 
-### Using Static Response
+### Using Class Response
 
