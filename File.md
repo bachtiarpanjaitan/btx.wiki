@@ -11,7 +11,7 @@
 #### Available Options File Upload
 | option | Description | default | required |
 |--|--|--|--|
-| file | Attribute image request | image | y |
+| file | Attribute image request | file | y |
 | path | Destination path | - | y |
 | permission | Destination path | - | n |
 
