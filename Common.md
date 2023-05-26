@@ -5,6 +5,8 @@
 
 ##### Example
 
+###### SpellNumber::generate()
+
 Spelling number 225000
 
 ```
