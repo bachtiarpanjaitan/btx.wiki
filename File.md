@@ -1,4 +1,5 @@
 ### Using Class Upload
+Save image or file from Request parameter
 #### Available Options Image Upload
 | option | Description | default | required |
 |--|--|--|--|
