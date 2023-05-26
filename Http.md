@@ -55,4 +55,12 @@ class BlogService {
 ```
 
 ### Using Class Response
-
+#### Available Methods
+| method | Description |
+|--|--|
+| ok(text,data,appendData) | status code 200 |
+| badRequest(text,direction) | status code 400 |
+| movedPermanently(text,direction) | status code 301 |
+| unauthorized() | status code 401 |
+| notFound(text,direction) | status code 404 |
+| internalServerError(text,data) | status code 500 |
