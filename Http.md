@@ -36,7 +36,8 @@ StaticResponse.php use for generalization response code, actually extend functio
     - To make response 404 (server error)
     - **@param** *appendText*append text to response
     - **@return** array
-> Example use
+
+#### Example
 
 ```
 use Btx\Http\Traits\StaticResponse;
