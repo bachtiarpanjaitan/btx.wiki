@@ -1,5 +1,4 @@
-### Using Class Upload
-#### Available Options Image Upload
+#### Available Methods
 | Methods | Class | Description |
 |--|--|--|
 | generate(number, language) | SpellNumber | Spelling number into another language. Available language: id (default)|
