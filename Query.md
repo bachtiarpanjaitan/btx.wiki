@@ -67,7 +67,7 @@ so, to filter data using department name or division name from user list you can
 
 Example:
 ```
-use Btx\QueryFilter\Traits\QueryFilter; 
+use Btx\Query\Traits\QueryFilter; 
 class UserController extends Controller(){
    use QueryFilter;
 
