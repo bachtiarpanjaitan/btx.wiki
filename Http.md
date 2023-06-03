@@ -32,6 +32,11 @@ StaticResponse.php use for generalization response code, actually extend functio
     - **@param** *appendText* append text direction to response
     - **@param** *appendTextDir* text
     - **@return** array
+- _response405(appendText, appendTextdir)_
+    - To make response 405 (method not allowed)
+    - **@param** *appendText* append text direction to response
+    - **@param** *appendTextDir* text
+    - **@return** array
 - _response500(appendText, data)_
     - To make response 404 (server error)
     - **@param** *appendText*append text to response
@@ -63,6 +68,7 @@ class BlogService {
 | movedPermanently(text,direction) | status code 301 |
 | unauthorized() | status code 401 |
 | notFound(text,direction) | status code 404 |
+| notAllowed(text,direction) | status code 405 |
 | internalServerError(text,data) | status code 500 |
 
 #### Example
