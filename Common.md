@@ -1,7 +1,7 @@
 #### Available Methods
 | Methods | Class | Description |
 |--|--|--|
-| generate(number, language) | SpellNumber | Spelling number into another language. Available language: id (default)|
+| generate(number, language) | SpellNumber | Spelling number into another language. Available language: id (Indonesian: default),en (English)|
 | onCoordinateRadius(needle, haystack) | Map | To determine the coordinates are within a predetermined radius in meter|
 
 ##### Example
