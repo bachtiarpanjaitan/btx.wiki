@@ -26,3 +26,23 @@ class UserController {
 }
 
 ```
+
+###### Map::inCoordinateRadius()
+If you want to search <code>-6.248390079516094, 106.78650109830369</code> is in radius <code>-6.248269838250153, 106.7853721399023</code> with distance 50 meter.
+
+```
+use Btx\Common\Map;
+use Btx\Http\Response;
+
+class UserController {
+
+    /** function to coordinate is in radius */
+    ...
+        $centerPoint = [-6.248269838250153, 106.7853721399023];
+        $point = ['radius' => 50, 'lat' => -6.248390079516094, 'lng' => 106.78650109830369];
+        $onRadius = Map::inCoordinateRadius($centerPoint,$point);
+        Response::ok('Is on Radius Center Point?.',$onRadius)
+    ...
+}
+
+```
