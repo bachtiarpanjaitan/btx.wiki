@@ -39,8 +39,12 @@ class UserController {
     /** function to coordinate is in radius */
     ...
         $centerPoint = [-6.248269838250153, 106.7853721399023];
-        $point = ['radius' => 50, 'lat' => -6.248390079516094, 'lng' => 106.78650109830369];
-        $onRadius = Map::inCoordinateRadius($centerPoint,$point);
+        $point = [
+          'radius' => 50, 
+          'lat' => -6.248390079516094, 
+          'lng' => 106.78650109830369
+        ];
+        $inRadius = Map::inCoordinateRadius($centerPoint,$point);
         Response::ok('Is on Radius Center Point?.',$onRadius)
     ...
 }
