@@ -105,6 +105,13 @@ Result attribute must be:
 
 #### Example
 If you want to retrieve all file/folder in public directory
+
+Import Directory Class in your working file with:
+
+<code>use Btx\File\Directory;</code>
+
+then,
+
 ```
 $dir = new Directory();
 $dir->withNavigation = true; //if you want to show navigation folder
