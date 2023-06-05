@@ -100,6 +100,8 @@ Result attribute must be:
     "updated_at": "file/folder updated timestamps"
 }
 
+![Result Attribute](https://api.bataxdev.com/uploads/Screenshot_2023_06_05_at_12_52_30_f2bcbdbed2.png?updated_at=2023-06-05T05:53:02.589Z)
+
 ```
 
 #### Example
