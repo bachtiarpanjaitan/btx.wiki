@@ -62,4 +62,19 @@ Return format must be array like:
 
 ```
 
-## Directory
+## Directory Management
+The fastest way to manage and view your directory. Directory class was support with some Laravel Collection methods.
+#### Laravel Collection methods available in Directory
+- [first](https://laravel.com/docs/7.x/collections#method-first)
+- [last](https://laravel.com/docs/7.x/collections#method-last)
+- [count](https://laravel.com/docs/7.x/collections#method-count)
+- [toArray](https://laravel.com/docs/7.x/collections#method-toarray)
+- [where](https://laravel.com/docs/7.x/collections#method-where)
+- [whereIn](https://laravel.com/docs/7.x/collections#method-wherein)
+- [whereNotIn](https://laravel.com/docs/7.x/collections#method-wherenotin)
+- [sortBy](https://laravel.com/docs/7.x/collections#method-sortby)
+- [sortByDesc](https://laravel.com/docs/7.x/collections#method-sortbydesc)
+- [groupBy](https://laravel.com/docs/7.x/collections#method-groupby)
+
+#### Available Attributes Directory
+- withNavigation (default <code>false</code>) to show/hide navigation folder
