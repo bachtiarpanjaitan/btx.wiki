@@ -82,4 +82,32 @@ The fastest way to manage and view your directory. Directory class was support w
 #### Available methods in Directory
 - <code>get()</code> : to retrieve list of file/folder on given path
 - <code>setBasePath()</code> : set path in Directory object
-- <code>createFolder</code> : to create new folder in given path
+- <code>createFolder()</code> : to create new folder in given path
+
+#### Example
+If you want to retrieve all file/folder in public directory
+```
+$dir = new Directory();
+$dir->withNavigation = true; //if you want to show navigation folder
+$files = $dir->scan('/public')->get();
+
+// if default path has set into /public
+$files = $dir->scan()->get();
+
+```
+
+If you want to use Laravel collection
+```
+$dir = new Directory();
+$dir->withNavigation = false; //if you don't want to show navigation folder
+
+// get files in public where extension is <code>pdf</code>
+$files = $dir->scan('/public')->where('extension','pdf')->get();
+
+// get first file from public folder
+$files = $dir->scan('/public')->where('extension','pdf')->first();
+
+// count all file/folder in public folder
+$files = $dir->scan('/public')->count();
+
+```
