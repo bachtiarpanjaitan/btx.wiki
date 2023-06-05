@@ -127,7 +127,7 @@ If you want to use Laravel Collection
 $dir = new Directory();
 $dir->withNavigation = false; //if you don't want to show navigation folder
 
-// get files in public where extension is <code>pdf</code>
+// get files in public where extension is pdf
 $files = $dir->scan('/public')->where('extension','pdf')->get();
 
 // get first file from public folder where extension is pdf
