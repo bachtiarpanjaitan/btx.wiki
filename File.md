@@ -134,4 +134,7 @@ $files = $dir->scan('/public')->where('extension','pdf')->first();
 // count all file/folder in public folder
 $files = $dir->scan('/public')->count();
 
+// if you want count folder only
+$files = $dir->scan('/public')->where('extension','.')->count();
+
 ```
