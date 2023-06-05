@@ -1,4 +1,4 @@
-### Using Class Upload
+### Upload
 Save image or file from Request parameter
 #### Available Options Image Upload
 | Option | Description | Default | Required |
@@ -61,3 +61,5 @@ Return format must be array like:
 ]
 
 ```
+
+### Directory
