@@ -78,3 +78,8 @@ The fastest way to manage and view your directory. Directory class was support w
 
 #### Available Attributes Directory
 - withNavigation (default <code>false</code>) to show/hide navigation folder
+
+#### Available methods in Directory
+- <code>get()</code> : to retrieve list of file/folder on given path
+- <code>setBasePath()</code> : set path in Directory object
+- <code>createFolder</code> : to create new folder in given path
