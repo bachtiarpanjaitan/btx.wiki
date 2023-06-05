@@ -84,7 +84,7 @@ The fastest way to manage and view your directory. Directory class was support w
 - <code>setBasePath()</code> : set path in Directory object
 - <code>createFolder()</code> : to create new folder in given path
 
-### Result Attribute
+#### Result Attribute
 Result attribute must be:
 
 ```
