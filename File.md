@@ -96,7 +96,7 @@ $files = $dir->scan()->get();
 
 ```
 
-If you want to use Laravel collection
+If you want to use Laravel Collection
 ```
 $dir = new Directory();
 $dir->withNavigation = false; //if you don't want to show navigation folder
@@ -104,7 +104,7 @@ $dir->withNavigation = false; //if you don't want to show navigation folder
 // get files in public where extension is <code>pdf</code>
 $files = $dir->scan('/public')->where('extension','pdf')->get();
 
-// get first file from public folder
+// get first file from public folder where extension is pdf
 $files = $dir->scan('/public')->where('extension','pdf')->first();
 
 // count all file/folder in public folder
