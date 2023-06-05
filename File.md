@@ -84,6 +84,24 @@ The fastest way to manage and view your directory. Directory class was support w
 - <code>setBasePath()</code> : set path in Directory object
 - <code>createFolder()</code> : to create new folder in given path
 
+### Result Format
+All result format must be:
+
+```
+{
+    "id": "increment index file/folder",
+    "name": "file/folder name",
+    "permission": "file/folder permission",
+    "path": "navigation path",
+    "extension": "file extension, .(dot) if it's folder",
+    "size": "size in string format",
+    "byte": "size in byte",
+    "created_at": "file/folder created timestamps",
+    "updated_at": "file/folder updated timestamps"
+}
+
+```
+
 #### Example
 If you want to retrieve all file/folder in public directory
 ```
