@@ -104,13 +104,11 @@ Result attribute must be array like:
 ![Result Attribute](https://api.bataxdev.com/uploads/Screenshot_2023_06_05_at_12_52_30_f2bcbdbed2.png?updated_at=2023-06-05T05:53:02.589Z)
 
 #### Example
-If you want to retrieve all file/folder in public directory
-
-Import Directory Class in your working file with:
+If you want to retrieve all file/folder in public directory.Import Directory Class in your working file with:
 
 <code>use Btx\File\Directory;</code>
 
-then,
+You can set default folder for scanning, available in **btx.php** in config folder your project with key <code>base_file_path</code>. If file doesn't exist, you can try to publish config using artisan command <code>php artisan vendor:publish</code> and select index one of Btx Provider or type <code>0</code> to publish all listed packages.
 
 ```
 $dir = new Directory();
