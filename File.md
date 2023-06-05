@@ -85,10 +85,10 @@ The fastest way to manage and view your directory. Directory class was support w
 - <code>createFolder()</code> : to create new folder in given path
 
 #### Result Attribute
-Result attribute must be:
+Result attribute must be array like:
 
 ```
-{
+[
     "id": "increment index file/folder",
     "name": "file/folder name",
     "permission": "file/folder permission",
@@ -98,7 +98,7 @@ Result attribute must be:
     "byte": "size in byte",
     "created_at": "file/folder created timestamps",
     "updated_at": "file/folder updated timestamps"
-}
+]
 
 ```
 ![Result Attribute](https://api.bataxdev.com/uploads/Screenshot_2023_06_05_at_12_52_30_f2bcbdbed2.png?updated_at=2023-06-05T05:53:02.589Z)
